@@ -42,45 +42,46 @@ Sunday                   336 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     9 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.84 % 
-Markdown                 7 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
-Other                    3 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-HTTP Request             1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-SQL                      1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+Markdown                 9 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   31.72 % 
+Java                     5 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   18.62 % 
+Other                    4 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
+HTTP Request             1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+YAML                     1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 27 mins      ███████████░░░░░░░░░░░░░░   44.17 % 
-IntelliJ IDEA            12 hrs 43 mins      ██████████░░░░░░░░░░░░░░░   41.74 % 
-Neovim                   4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Claude Code              14 hrs 10 mins      ████████████░░░░░░░░░░░░░   47.53 % 
+IntelliJ IDEA            9 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   32.15 % 
+Neovim                   6 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
+Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      30 hrs 28 mins      █████████████████████████   100.00 % 
+Mac                      29 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 21 mins (66.8%)
+⏱ AI Coding Time: 22 hrs 37 mins (75.88%)
 
-✍️ 2,224 lines written by AI, 10,800 lines written by hand (17.08% AI-written)
+✍️ 2,767 lines written by AI, 2,367 lines written by hand (53.9% AI-written)
 
-🔤 10,465,500 Input Tokens, 1,641,187 Output Tokens
+🔤 11,599,156 Input Tokens, 1,761,914 Output Tokens
 
-💵 $76.35 Estimated AI Cost This Week
+💵 $84.82 Estimated AI Cost This Week
 
-🧠 108 AI Sessions, 367 AI Prompts
+🧠 133 AI Sessions, 437 AI Prompts
 
-Opus                     1,217 lines         █████████████░░░░░░░░░░░░   52.23 % 
-Sonnet                   566 lines           ██████░░░░░░░░░░░░░░░░░░░   24.29 % 
-GPT                      547 lines           ██████░░░░░░░░░░░░░░░░░░░   23.48 % 
+Opus                     1,532 lines         █████████████░░░░░░░░░░░░   53.77 % 
+Sonnet                   772 lines           ███████░░░░░░░░░░░░░░░░░░   27.10 % 
+GPT                      545 lines           █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Intellijidea             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 17.08% of written lines came from AI
-📚 Verbose Prompter — average 1,999 characters per prompt
+⚖️ Balanced with AI — 53.9% of written lines came from AI
+📚 Verbose Prompter — average 1,682 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.74% of changed lines were hand-edited
+🚀 High AI Trust — 47.51% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -96,5 +97,5 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 20:59:27 UTC
+ Last Updated on 04/12/2026 00:37:57 UTC
 <!--END_SECTION:waka-->
