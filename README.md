@@ -42,47 +42,47 @@ Sunday                   339 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    18 hrs 31 mins      █████████░░░░░░░░░░░░░░░░   36.17 % 
-Markdown                 16 hrs 46 mins      ████████░░░░░░░░░░░░░░░░░   32.77 % 
-Kotlin                   2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
-JSON                     2 hrs 43 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-Text                     1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Markdown                 20 hrs 8 mins       █████████░░░░░░░░░░░░░░░░   36.26 % 
+Other                    17 hrs 18 mins      ████████░░░░░░░░░░░░░░░░░   31.14 % 
+JSON                     5 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Kotlin                   2 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+SQL                      1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
 
 🔥 Editors: 
-Claude Code              31 hrs 52 mins      ████████████████░░░░░░░░░   62.26 % 
-Neovim                   12 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   23.54 % 
-IntelliJ IDEA            7 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Codex CLI                11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
-Unknown Editor           4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Claude Code              36 hrs 2 mins       ████████████████░░░░░░░░░   64.88 % 
+Neovim                   11 hrs 47 mins      █████░░░░░░░░░░░░░░░░░░░░   21.22 % 
+IntelliJ IDEA            7 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+Codex CLI                11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 💻 Operating System: 
-Mac                      51 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      55 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 hrs 34 mins (89.01%)
+⏱ AI Coding Time: 49 hrs 20 mins (88.82%)
 
-✍️ 3,976 lines written by AI, 423 lines written by hand (90.38% AI-written)
+✍️ 3,513 lines written by AI, 402 lines written by hand (89.73% AI-written)
 
-🔤 11,074,309 Input Tokens, 2,225,539 Output Tokens
+🔤 10,389,387 Input Tokens, 2,262,277 Output Tokens
 
-💵 $116.70 Estimated AI Cost This Week
+💵 $121.60 Estimated AI Cost This Week
 
-🧠 194 AI Sessions, 1145 AI Prompts
+🧠 181 AI Sessions, 1332 AI Prompts
 
-Opus                     3,273 lines         ████████████████████░░░░░   79.83 % 
-Sonnet                   657 lines           ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-GPT                      98 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
-Qwen                     72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Opus                     3,092 lines         █████████████████████░░░░   84.55 % 
+Sonnet                   368 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+GPT                      125 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Qwen                     72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.38% of written lines came from AI
-📄 Detailed Prompter — average 633 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 36.63% of changed lines were hand-edited
+🤖 AI-Driven — 89.73% of written lines came from AI
+📄 Detailed Prompter — average 562 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 40.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -98,5 +98,5 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 13:55:59 UTC
+ Last Updated on 11/12/2026 14:28:01 UTC
 <!--END_SECTION:waka-->
